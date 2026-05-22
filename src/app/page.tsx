@@ -24,6 +24,7 @@ export default function Home() {
         </time>
       )}
       <h2>really cool</h2>
+      new branch!
     </main>
   );
 }
